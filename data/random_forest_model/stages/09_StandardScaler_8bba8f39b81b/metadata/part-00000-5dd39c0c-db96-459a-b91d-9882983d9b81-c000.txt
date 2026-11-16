@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StandardScalerModel","timestamp":1793262776061,"sparkVersion":"4.2.0","uid":"StandardScaler_8bba8f39b81b","paramMap":{"inputCol":"raw_features","outputCol":"features","withMean":false,"withStd":true},"defaultParamMap":{"outputCol":"StandardScaler_8bba8f39b81b__output","withMean":false,"withStd":true}}

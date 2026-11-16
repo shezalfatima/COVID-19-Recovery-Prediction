@@ -1,0 +1,13 @@
+﻿Spanish_Column,English_Name,Meaning
+edad,age,Patient age
+unidad_medida,age_unit,"1 = years, 2 = months, 3 = days"
+sexo,gender,F = female and M = male
+departamento_nom,region,Department or district of the case
+fuente_tipo_contagio,contagion_type,"Community, related to a case, or imported"
+ubicacion,care_location,Where the patient is (home or hospital)
+estado,severity,Severity (mostly mild)
+recuperado,recovery_status,Recovered or deceased
+fecha_diagnostico,diagnosis_date,Date of diagnosis
+fecha_recuperado,recovery_date,Date of recovery
+fecha_inicio_sintomas,symptom_start_date,Date symptoms began
+per_etn_,ethnic_group,Ethnic group code

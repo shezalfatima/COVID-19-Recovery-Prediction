@@ -1,0 +1,14 @@
+# Core Web Application Framework
+streamlit>=1.35.0
+
+# Distributed Machine Learning & Data Processing
+pyspark>=3.5.0,<=4.3.0
+
+# Scientific Computing & Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+
+# Interactive Data Visualization
+plotly>=5.18.0
+altair>=5.0.0
