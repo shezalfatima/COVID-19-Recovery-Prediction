@@ -22,3 +22,14 @@ spark-warehouse/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Hadoop temporary files
+.hadoop/
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
