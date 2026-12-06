@@ -1,6 +1,6 @@
 # COVID-19 Recovery Time Prediction Web Application
 
-> **INT315 Machine Learning Project**  
+>   
 > **Predicting COVID-19 Patient Recovery Durations using Apache Spark and Random Forest Regression**
 
 ---
